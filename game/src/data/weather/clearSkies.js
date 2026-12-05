@@ -1,0 +1,18 @@
+export const CLEAR_SKIES = {
+  id: 'clear',
+  name: 'CLEAR-SKY RUN',
+  shortName: 'CLEAR',
+  forecast: 'Dry asphalt · still air · stable braking',
+  startingWater: 0,
+  waterCeiling: .04,
+  rainRate: 0,
+  evaporation: .0006,
+  windMetersPerSecond: 0,
+  gustMetersPerSecond: 0,
+  gustPeriod: 19,
+  windAngle: .2,
+  ambientTemperature: 26,
+  haze: 0,
+  particle: 'none',
+  precipitation: 0,
+};

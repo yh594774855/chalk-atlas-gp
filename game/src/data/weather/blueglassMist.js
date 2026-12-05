@@ -1,0 +1,18 @@
+export const BLUEGLASS_MIST = {
+  id: 'blueglass-mist',
+  name: 'BLUEGLASS MIST',
+  shortName: 'MIST',
+  forecast: 'Cool air · damp paint · mist lifting by lap three',
+  startingWater: .14,
+  waterCeiling: .19,
+  rainRate: 0,
+  evaporation: .0014,
+  windMetersPerSecond: 2.1,
+  gustMetersPerSecond: 1.1,
+  gustPeriod: 14,
+  windAngle: .82,
+  ambientTemperature: 17,
+  haze: .075,
+  particle: 'mist',
+  precipitation: .06,
+};

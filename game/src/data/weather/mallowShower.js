@@ -1,0 +1,18 @@
+export const MALLOW_SHOWER = {
+  id: 'mallow-shower',
+  name: 'MALLOW SHOWER',
+  shortName: 'SHOWERS',
+  forecast: 'Wet paint · standing water building on open corners',
+  startingWater: .31,
+  waterCeiling: .58,
+  rainRate: .0018,
+  evaporation: .0002,
+  windMetersPerSecond: 1.7,
+  gustMetersPerSecond: 1.25,
+  gustPeriod: 11,
+  windAngle: -.48,
+  ambientTemperature: 19,
+  haze: .025,
+  particle: 'rain',
+  precipitation: .72,
+};

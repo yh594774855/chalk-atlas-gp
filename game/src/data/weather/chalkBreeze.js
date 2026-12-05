@@ -1,0 +1,18 @@
+export const CHALK_BREEZE = {
+  id: 'chalk-breeze',
+  name: 'CHALK BREEZE',
+  shortName: 'DUST WIND',
+  forecast: 'Dry verges · gusty ridge · loose apex dust',
+  startingWater: 0,
+  waterCeiling: .03,
+  rainRate: 0,
+  evaporation: .0004,
+  windMetersPerSecond: 4.5,
+  gustMetersPerSecond: 3.2,
+  gustPeriod: 8,
+  windAngle: 1.12,
+  ambientTemperature: 22,
+  haze: .035,
+  particle: 'dust',
+  precipitation: 0,
+};
